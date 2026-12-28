@@ -53,6 +53,7 @@ const sampleProducts = [
     image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
     stock: 12,
   },
+  
 ];
 
 const seedDatabase = async () => {
