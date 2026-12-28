@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopSphere | Simple E-Commerce Store</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="navbar-root"></div>
+
+    <main class="container">
+      <section class="hero">
+        <div>
+          <h1>Everyday Essentials, Delivered Simply.</h1>
+          <p>
+            Browse quality electronics, fashion, accessories, and home
+            essentials with easy cart management and Cash on Delivery checkout.
+          </p>
+          <div class="hero-actions">
+            <a href="products.html" class="btn btn-primary"
+              >Shop All Products</a
+            >
+            <a href="orders.html" class="btn btn-secondary">Track Orders</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Why Shop With Us</h3>
+          <ul>
+            <li>&#10003; Curated catalog with instant search</li>
+            <li>&#10003; Persistent cart synced to your account</li>
+            <li>&#10003; Simple Cash on Delivery checkout</li>
+            <li>&#10003; Live order status tracking</li>
+          </ul>
+        </div>
+      </section>
+
+      <form id="home-search-form" class="filter-bar">
+        <input
+          type="search"
+          id="home-search-input"
+          placeholder="Search for headphones, backpacks, watches..."
+        />
+        <button type="submit" class="btn btn-primary">Search Products</button>
+      </form>
+
+      <div id="home-alert" class="alert hidden"></div>
+
+      <section>
+        <div class="section-header">
+          <h2>Featured Products</h2>
+          <a href="products.html" class="btn btn-secondary btn-sm"
+            >View All &rarr;</a
+          >
+        </div>
+        <div id="featured-products" class="products-grid">
+          <div class="loading-box">
+            <div class="spinner"></div>
+            <p>Loading featured products...</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        CodeAlpha Full Stack Internship &mdash; Simple E-Commerce Store
+      </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

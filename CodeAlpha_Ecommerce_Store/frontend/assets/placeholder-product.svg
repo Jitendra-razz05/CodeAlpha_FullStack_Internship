@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" fill="#EEF2F7"/>
+  <rect x="220" y="110" width="160" height="140" rx="16" fill="#CBD5E1"/>
+  <circle cx="265" cy="155" r="18" fill="#94A3B8"/>
+  <path d="M235 230L285 180L325 215L345 195L365 230H235Z" fill="#64748B"/>
+  <text x="300" y="290" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="20" font-weight="600">Product Image</text>
+</svg>
