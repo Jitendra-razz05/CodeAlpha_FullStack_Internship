@@ -5,7 +5,7 @@
  * before deploying the frontend to Vercel or Netlify.
  */
 (function (global) {
-  const PRODUCTION_API_URL = "https://your-ecommerce-backend.onrender.com/api";
+const PRODUCTION_API_URL = "https://shopsphere-backend-035x.onrender.com/api";
   const LOCAL_DEV_API_URL = "http://127.0.0.1:5001/api";
 
   const isLocalHost = ["localhost", "127.0.0.1"].includes(global.location.hostname);
