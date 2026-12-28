@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseConnect | Social Media Platform</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main class="container">
+    <section class="landing-hero">
+      <h1>Connect, Share, and Engage on PulseConnect</h1>
+      <p>Share updates with your network, follow creators you care about, like posts, and join conversations through comments.</p>
+      <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+        <a href="register.html" class="btn btn-secondary">Create Account</a>
+        <a href="login.html" class="btn btn-primary" style="border-color:rgba(255,255,255,0.4);">Sign In</a>
+      </div>
+    </section>
+
+    <section class="feature-grid">
+      <div class="panel">
+        <h3>Share Posts</h3>
+        <p style="color:var(--muted);margin-top:6px;">Publish text updates and photos, and edit or delete your own posts anytime.</p>
+      </div>
+      <div class="panel">
+        <h3>Likes &amp; Comments</h3>
+        <p style="color:var(--muted);margin-top:6px;">React to posts with likes and discuss ideas in real MongoDB-backed comment threads.</p>
+      </div>
+      <div class="panel">
+        <h3>Follow Network</h3>
+        <p style="color:var(--muted);margin-top:6px;">Follow and unfollow users, view followers/following lists, and customize your profile.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">CodeAlpha Full Stack Internship &mdash; Social Media Platform</div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      window.SocialApp.renderNavbar("home");
+      if (window.SocialApp.getToken()) {
+        window.location.href = "feed.html";
+      }
+    });
+  </script>
+</body>
+</html>

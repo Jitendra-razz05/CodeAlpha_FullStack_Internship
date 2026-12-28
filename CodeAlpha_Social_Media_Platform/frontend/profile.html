@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile | PulseConnect</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main class="container">
+    <div id="profile-alert" class="alert hidden"></div>
+
+    <div id="profile-card" class="panel" style="margin-bottom:24px;">
+      <div class="loading-box"><div class="spinner"></div><p>Loading profile...</p></div>
+    </div>
+
+    <div id="edit-profile-panel" class="panel hidden" style="margin-bottom:24px;">
+      <h2 style="font-size:1.2rem;margin-bottom:14px;">Edit Profile</h2>
+      <form id="edit-profile-form">
+        <div class="form-group">
+          <label for="edit-name">Full Name</label>
+          <input type="text" id="edit-name" required minlength="2" />
+        </div>
+        <div class="form-group">
+          <label for="edit-bio">Bio</label>
+          <textarea id="edit-bio" rows="3" maxlength="280"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="edit-avatar">Avatar URL (optional)</label>
+          <input type="url" id="edit-avatar" placeholder="https://..." />
+        </div>
+        <div style="display:flex;gap:10px;">
+          <button type="submit" class="btn btn-primary btn-sm">Save Changes</button>
+          <button type="button" id="cancel-edit-profile" class="btn btn-secondary btn-sm">Cancel</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="feed-layout">
+      <section>
+        <h2 style="margin-bottom:14px;">Posts</h2>
+        <div id="profile-posts">
+          <div class="loading-box"><div class="spinner"></div><p>Loading posts...</p></div>
+        </div>
+      </section>
+
+      <aside style="display:grid;gap:18px;">
+        <div class="panel">
+          <h3 style="font-size:1.05rem;margin-bottom:10px;">Followers (<span id="followers-count-label">0</span>)</h3>
+          <div id="followers-list"></div>
+        </div>
+        <div class="panel">
+          <h3 style="font-size:1.05rem;margin-bottom:10px;">Following (<span id="following-count-label">0</span>)</h3>
+          <div id="following-list"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">CodeAlpha Full Stack Internship &mdash; Social Media Platform</div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

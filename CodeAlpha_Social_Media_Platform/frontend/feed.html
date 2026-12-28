@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feed | PulseConnect</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main class="container">
+    <div id="feed-alert" class="alert hidden"></div>
+
+    <div class="feed-layout">
+      <section>
+        <div class="feed-tabs">
+          <button type="button" class="btn btn-primary btn-sm" id="tab-all">All Posts</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="tab-following">Following</button>
+          <a href="create-post.html" class="btn btn-secondary btn-sm" style="margin-left:auto;">+ Create Post</a>
+        </div>
+
+        <div id="posts-feed">
+          <div class="loading-box"><div class="spinner"></div><p>Loading posts...</p></div>
+        </div>
+      </section>
+
+      <aside class="panel">
+        <h2 style="font-size:1.15rem;margin-bottom:12px;">Discover People</h2>
+        <form id="user-search-form" style="display:flex;gap:8px;margin-bottom:14px;">
+          <input
+            type="search"
+            id="user-search-input"
+            placeholder="Search name or @username"
+            style="flex:1;padding:8px 10px;border:1px solid var(--border);border-radius:8px;"
+          />
+          <button type="submit" class="btn btn-secondary btn-sm">Find</button>
+        </form>
+        <div id="discover-users-list">
+          <div class="loading-box"><div class="spinner"></div><p>Loading users...</p></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">CodeAlpha Full Stack Internship &mdash; Social Media Platform</div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/feed.js"></script>
+</body>
+</html>
