@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskBoard | Project Management Tool</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="navbar-root"></div>
+
+    <main class="container">
+      <section class="hero">
+        <div>
+          <h1>Organize Group Projects and Track Every Task.</h1>
+          <p>
+            Create team projects, invite collaborators, assign tasks with
+            priorities and due dates, move cards across boards, and discuss
+            updates with comments.
+          </p>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap">
+            <a href="register.html" class="btn btn-primary">Get Started</a>
+            <a href="login.html" class="btn btn-secondary">Sign In</a>
+          </div>
+        </div>
+        <div>
+          <img
+            src="assets/board-illustration.svg"
+            alt="Kanban Board Illustration"
+            style="width: 100%; border-radius: 12px"
+          />
+        </div>
+      </section>
+
+      <section class="projects-grid">
+        <div class="panel">
+          <h3>Team Collaboration</h3>
+          <p style="color: var(--muted); margin-top: 6px">
+            Create group projects, add team members by email, and assign tasks
+            to teammates.
+          </p>
+        </div>
+        <div class="panel">
+          <h3>Kanban Task Boards</h3>
+          <p style="color: var(--muted); margin-top: 6px">
+            Track work clearly across To Do, In Progress, and Completed columns.
+          </p>
+        </div>
+        <div class="panel">
+          <h3>Priorities, Dates &amp; Comments</h3>
+          <p style="color: var(--muted); margin-top: 6px">
+            Set Low, Medium, or High priority, pick due dates, and collaborate
+            via task comments.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        CodeAlpha Full Stack Internship &mdash; Project Management Tool
+      </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        window.PmApp.renderNavbar("home");
+        if (window.PmApp.getToken()) {
+          window.location.href = "dashboard.html";
+        }
+      });
+    </script>
+  </body>
+</html>

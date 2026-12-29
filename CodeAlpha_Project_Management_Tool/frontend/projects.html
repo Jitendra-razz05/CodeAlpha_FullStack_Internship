@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | TaskBoard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main class="container">
+    <div class="section-header">
+      <h1>Projects</h1>
+    </div>
+
+    <div id="projects-alert" class="alert hidden"></div>
+
+    <div class="two-col-layout" style="grid-template-columns:1fr 1.8fr;">
+      <section class="panel">
+        <h2 id="project-form-title" style="margin-bottom:14px;">Create New Project</h2>
+        <form id="project-form">
+          <input type="hidden" id="edit-project-id" />
+          <div class="form-group">
+            <label for="project-name">Project Name</label>
+            <input type="text" id="project-name" required placeholder="e.g., Website Redesign" />
+          </div>
+          <div class="form-group">
+            <label for="project-desc">Description</label>
+            <textarea id="project-desc" rows="4" placeholder="Describe project goals and scope..."></textarea>
+          </div>
+          <div style="display:flex;gap:10px;">
+            <button type="submit" id="save-project-btn" class="btn btn-primary">Create Project</button>
+            <button type="button" id="cancel-project-edit" class="btn btn-secondary hidden">Cancel</button>
+          </div>
+        </form>
+      </section>
+
+      <section>
+        <div id="projects-list" class="projects-grid">
+          <div class="loading-box" style="grid-column:1/-1;"><div class="spinner"></div><p>Loading projects...</p></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">CodeAlpha Full Stack Internship &mdash; Project Management Tool</div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | TaskBoard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main class="container">
+    <div class="section-header">
+      <div>
+        <h1>Workspace Dashboard</h1>
+        <p style="color:var(--muted);" id="welcome-subtitle">Overview of your active projects and tasks.</p>
+      </div>
+      <a href="projects.html" class="btn btn-primary">Manage Projects</a>
+    </div>
+
+    <div id="dashboard-alert" class="alert hidden"></div>
+
+    <section class="stats-grid" id="stats-grid">
+      <div class="stat-card"><div class="stat-value" id="stat-projects">-</div><div class="stat-label">Projects</div></div>
+      <div class="stat-card"><div class="stat-value" id="stat-todo">-</div><div class="stat-label">To Do Tasks</div></div>
+      <div class="stat-card"><div class="stat-value" id="stat-progress">-</div><div class="stat-label">In Progress</div></div>
+      <div class="stat-card"><div class="stat-value" id="stat-completed">-</div><div class="stat-label">Completed</div></div>
+    </section>
+
+    <div class="two-col-layout">
+      <section class="panel">
+        <div class="section-header" style="margin-bottom:14px;">
+          <h2>Recent Projects</h2>
+          <a href="projects.html" class="btn btn-secondary btn-sm">View All</a>
+        </div>
+        <div id="recent-projects">
+          <div class="loading-box"><div class="spinner"></div><p>Loading projects...</p></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-header" style="margin-bottom:14px;">
+          <h2>Upcoming Tasks</h2>
+          <a href="tasks.html" class="btn btn-secondary btn-sm">All Tasks</a>
+        </div>
+        <div id="upcoming-tasks">
+          <div class="loading-box"><div class="spinner"></div><p>Loading tasks...</p></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">CodeAlpha Full Stack Internship &mdash; Project Management Tool</div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
