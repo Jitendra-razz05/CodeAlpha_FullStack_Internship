@@ -5,7 +5,7 @@
  * before deploying the frontend to Vercel or Netlify.
  */
 (function (global) {
-  const PRODUCTION_API_URL = "https://your-social-media-backend.onrender.com/api";
+  const PRODUCTION_API_URL = " https://codealpha-social-media-platform-9tvy.onrender.com/api";
   const LOCAL_DEV_API_URL = "http://127.0.0.1:5002/api";
 
   const isLocalHost = ["localhost", "127.0.0.1"].includes(global.location.hostname);
